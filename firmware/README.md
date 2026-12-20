@@ -1,8 +1,5 @@
 # SmartDrip firmware (ESP32)
 
-Starting point for the ECE team. Natnael owns this code: test it on the real circuit, tune it and be ready to
-explain every part in the defence.
-
 ## Files
 
 | File | What it does |
