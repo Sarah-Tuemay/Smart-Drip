@@ -76,18 +76,7 @@ The firmware tests run the real control logic on a laptop: watering stops when w
 cooldown, tank low, fertigation → rinse → diversion, stop button, sensor fault, `millis()` overflow and the
 hard pump limit.
 
-## Who sets what (Settings page)
-
-| Setting | Who measures it |
-|---|---|
-| Sensor raw values in dry and saturated soil | ECE (calibration) |
-| Pump A and B flow (mL/s) | Mechanical (measuring cylinder, 30 s, 3 times) |
-| Fertigation time, diversion time, salt limit | Chemical |
-| Roof area | Civil / Environmental |
-| Dry and wet thresholds | The group |
-
 ## Demo tips
 
-- Have the simulator ready as a backup in case the WiFi or the hardware fails on the day.
 - `POST /api/predictions/run` (the "Update now" link) refreshes the prediction immediately.
 - The dashboard works on a phone on the same WiFi: `http://<laptop-ip>:5173`.
