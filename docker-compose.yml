@@ -1,0 +1,17 @@
+# Starts PostgreSQL for the backend:  docker compose up -d
+# (If you install PostgreSQL directly instead, create the same user, password and database.)
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: smartdrip
+      POSTGRES_PASSWORD: smartdrip
+      POSTGRES_DB: smartdrip
+    ports:
+      - "5432:5432"
+    volumes:
+      - smartdrip-data:/var/lib/postgresql/data
+
+volumes:
+  smartdrip-data:

@@ -1,0 +1,11 @@
+{
+  "name": "smartdrip-simulator",
+  "version": "1.0.0",
+  "description": "Fake ESP32 that sends SmartDrip data to the backend",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node simulator.mjs --backfill 48"
+  }
+}
